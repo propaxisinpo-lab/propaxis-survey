@@ -165,7 +165,6 @@
   .send:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
   #msg { min-height: 22px; margin: 10px 2px 0; font-size: 14.5px; color: var(--warn); }
   footer { color: var(--muted); font-size: 13px; padding: 14px 2px 0; }
-  footer a { color: inherit; font-weight: 700; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 </style>
 </head>
@@ -236,12 +235,12 @@
     <p id="msg" role="status" aria-live="polite"></p>
   </form>
 
-  <footer>הלחיצה על הכפתור פותחת הודעה מוכנה בוואטסאפ אצלך — שום דבר לא נשלח לפני שתלחץ "שלח" בוואטסאפ.<br>מספר זה מיועד להודעות וואטסאפ בלבד. לשיחה ישירה: <a href="tel:+972526292484" dir="ltr">052-6292484</a>.</footer>
+  <footer>הלחיצה על הכפתור פותחת הודעה מוכנה בוואטסאפ אצלך — שום דבר לא נשלח לפני שתלחץ "שלח" בוואטסאפ.</footer>
 </main>
 
 <script>
 (function () {
-  var PHONE = '972526963358';
+  var PHONE = '972526292484';
   var form = document.getElementById('f');
   var send = document.getElementById('send');
   var bar = document.getElementById('bar');
